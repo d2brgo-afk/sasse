@@ -1,0 +1,16 @@
+[package]
+name = "sasse"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+
+[[bin]]
+name = "sasse"
+path = "src/main.rs"
